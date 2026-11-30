@@ -15,9 +15,16 @@
 </p>
 
 <p align="center">
-  <a href="https://wordpress.org/plugins/">WordPress</a> ·
-  <a href="https://github.com/mrwan-bg/kashida-coming-soon-maintenance-mode">GitHub repository</a> ·
-  <a href="https://kashida.ly/">Kashida Media Services</a>
+  <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-5.8%2B-21759B?logo=wordpress&logoColor=white" alt="WordPress 5.8+"></a>
+  <img src="https://img.shields.io/badge/Tested%20up%20to-7.1-21759B?logo=wordpress&logoColor=white" alt="Tested up to WordPress 7.1">
+  <img src="https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white" alt="PHP 7.4+">
+  <img src="https://img.shields.io/badge/Version-1.2.0-orange" alt="Version 1.2.0">
+  <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/License-GPLv2%2B-blue" alt="GPL v2 or later"></a>
+</p>
+
+<p align="center">
+  <a href="https://kashida.ly/"><img src="https://img.shields.io/badge/Developed%20by-Kashida%20Media%20Services-F15A24?logo=wordpress&logoColor=white" alt="Kashida Media Services"></a>
+  · <a href="https://github.com/mrwan-bg/kashida-coming-soon-maintenance-mode">GitHub Repository</a>
 </p>
 
 ## Overview
@@ -39,40 +46,48 @@ Kashida Coming Soon & Maintenance Mode hides your website behind a professional 
 
 ## Screenshots
 
-### 00 — Feature Showcase
-<p align="center">
-  <img src="images/Kashida%20Coming%20Soon%20Feature%20Showcase%2000.png" alt="Plugin feature showcase" width="100%">
-</p>
-
-### 01 — General Settings
-<p align="center">
-  <img src="images/Kashida%20General%20Tab%20Features%20Infographic%2001.png" alt="General settings and private preview features" width="100%">
-</p>
-
-### 02 — Content Settings
-<p align="center">
-  <img src="images/Kashida%20Content%20Tab%20Overview%2002.png" alt="Content settings overview" width="100%">
-</p>
-
-### 03 — Design Settings
-<p align="center">
-  <img src="images/Kashida%20Design%20Tab%20Showcase%2003.png" alt="Design settings showcase" width="100%">
-</p>
-
-### 04 — Colors & Typography
-<p align="center">
-  <img src="images/Colors%20%26%20Typography%20Customization%20UI%2004.png" alt="Colors and typography customization" width="100%">
-</p>
-
-### 05 — Backgrounds & Visual Effects
-<p align="center">
-  <img src="images/Kashida%20Backgrounds%20%26%20Visual%20Effects%2005.png" alt="Backgrounds and visual effects" width="100%">
-</p>
-
-### 06 — Coming Soon Design Modes
-<p align="center">
-  <img src="images/Kashida%20Coming%20Soon%20Design%20Modes%2006.png" alt="Coming Soon design modes" width="100%">
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>00 — Feature Showcase</strong><br>
+      <img src="images/Kashida%20Coming%20Soon%20Feature%20Showcase%2000.png" alt="Plugin feature showcase" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <strong>01 — General Settings</strong><br>
+      <img src="images/Kashida%20General%20Tab%20Features%20Infographic%2001.png" alt="General settings and private preview features" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>02 — Content Settings</strong><br>
+      <img src="images/Kashida%20Content%20Tab%20Overview%2002.png" alt="Content settings overview" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <strong>03 — Design Settings</strong><br>
+      <img src="images/Kashida%20Design%20Tab%20Showcase%2003.png" alt="Design settings showcase" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>04 — Colors &amp; Typography</strong><br>
+      <img src="images/Colors%20%26%20Typography%20Customization%20UI%2004.png" alt="Colors and typography customization" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <strong>05 — Backgrounds &amp; Visual Effects</strong><br>
+      <img src="images/Kashida%20Backgrounds%20%26%20Visual%20Effects%2005.png" alt="Backgrounds and visual effects" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>06 — Coming Soon Design Modes</strong><br>
+      <img src="images/Kashida%20Coming%20Soon%20Design%20Modes%2006.png" alt="Coming Soon design modes" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <strong>Kashida Media Services</strong><br>
+      <a href="https://kashida.ly/">Visit kashida.ly</a>
+    </td>
+  </tr>
+</table>
 
 ## Installation
 
