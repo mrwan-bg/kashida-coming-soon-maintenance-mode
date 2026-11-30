@@ -1,8 +1,14 @@
-# Kashida Coming Soon & Maintenance Mode
+<p align="center">
+  <img src="images/Kashida%20Coming%20Soon%20Showcase%20Cover.png" alt="Kashida Coming Soon & Maintenance Mode — showcase cover" width="100%">
+</p>
+
+<br>
 
 <p align="center">
   <img src="images/Kashida%20Coming%20Soon%20Maintenance%20Icon%20256.png" alt="Kashida Coming Soon & Maintenance Mode icon" width="128">
 </p>
+
+<h1 align="center">Kashida Coming Soon &amp; Maintenance Mode</h1>
 
 <p align="center">
   <strong>Professional Coming Soon, Maintenance Mode and Under Construction pages for WordPress.</strong>
@@ -12,10 +18,6 @@
   <a href="https://wordpress.org/plugins/">WordPress</a> ·
   <a href="https://github.com/mrwan-bg/kashida-coming-soon-maintenance-mode">GitHub repository</a> ·
   <a href="https://kashida.ly/">Kashida Media Services</a>
-</p>
-
-<p align="center">
-  <img src="images/Kashida%20Coming%20Soon%20Showcase%20Cover.png" alt="Kashida Coming Soon & Maintenance Mode showcase" width="100%">
 </p>
 
 ## Overview
@@ -30,7 +32,7 @@ Kashida Coming Soon & Maintenance Mode hides your website behind a professional 
 - **Built-in template:** Logo, headline, description, contact buttons and social icons.
 - **Multiple backgrounds:** Solid color, gradient, image with overlay, MP4, YouTube or Vimeo video with a fallback image.
 - **Typography controls:** Curated Google Fonts or a custom family name, with configurable weights and sizes.
-- **Custom Page mode:** Use a published page built with Gutenberg, Elementor, Bricks, Divi, WPBakery or a theme template — no shortcode required.
+- **Custom Page mode:** Use a published page built with Gutenberg, Elementor, Bricks, Divi, WPBakery or a theme template — no shortcode required. Builder compatibility should be tested on your own setup.
 - **Live Preview:** Preview unsaved changes in Desktop, Tablet and Mobile views.
 - **Maintenance responses:** Public page and REST API requests receive HTTP 503 with Retry-After and noindex directives. Administrators and valid client-preview sessions retain access.
 - **RTL and translation ready.**
@@ -92,6 +94,48 @@ The plugin may load Google Fonts when selected, and may load YouTube or Vimeo wh
 ## License
 
 This project is licensed under the GNU General Public License v2.0 or later. See the [GNU GPL v2 license](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) for details.
+
+---
+
+# الوصف باللغة العربية
+
+## نبذة عن الإضافة
+
+تتيح إضافة **Kashida Coming Soon & Maintenance Mode** إخفاء موقع WordPress مؤقتًا أثناء التصميم أو التطوير أو الصيانة، وعرض صفحة احترافية للزوار. كما تتيح مشاركة رابط معاينة خاص مع العميل ليتمكن من تصفح الموقع بالكامل دون الحاجة إلى إنشاء حساب أو تسجيل الدخول أو إدخال كلمة مرور أو رمز PIN.
+
+## أبرز المميزات
+
+- **تفعيل وضع الصيانة:** مفتاح رئيسي للتحكم في وضع الصيانة، مع مؤشر حالة في شريط إدارة WordPress.
+- **رابط معاينة خاص للعميل:** إنشاء رابط سري لمشاركة الموقع قيد التطوير، مع إمكانية إعادة إنشاء الرابط لإلغاء صلاحية الرابط السابق وجلساته.
+- **مدد جلسة مرنة:** 12 ساعة، أو 24 ساعة، أو 3 أيام، أو 7 أيام، أو حتى إغلاق جلسة المتصفح.
+- **قالب مدمج:** تخصيص الشعار والعنوان والوصف وأزرار التواصل وأيقونات الشبكات الاجتماعية.
+- **أنواع متعددة للخلفيات:** لون ثابت، تدرج لوني، صورة مع طبقة تراكب، أو فيديو MP4 وYouTube وVimeo مع صورة بديلة.
+- **التحكم في الخطوط:** اختيار خطوط Google Fonts أو إدخال اسم خط مخصص، مع التحكم في الأوزان والأحجام.
+- **وضع الصفحة المخصصة:** استخدام صفحة منشورة مصممة عبر Gutenberg أو Elementor أو Bricks أو Divi أو WPBakery أو قالب الموقع، دون الحاجة إلى Shortcode. يُنصح باختبار التوافق مع أداة بناء الصفحات المستخدمة في الموقع.
+- **معاينة مباشرة:** مشاهدة التعديلات غير المحفوظة بأوضاع سطح المكتب والتابلت والهاتف.
+- **استجابات الصيانة:** يحصل الزوار وطلبات REST API العامة على استجابة HTTP 503 مع ترويسة Retry-After وتوجيهات منع الفهرسة، بينما يحتفظ المسؤولون وأصحاب جلسات المعاينة الصالحة بإمكانية الوصول.
+- **دعم RTL والترجمة:** تتوافق صفحة العرض مع اتجاه اللغة وإعدادات الترجمة.
+
+## التثبيت والاستخدام
+
+1. ارفع مجلد الإضافة `kashida-coming-soon-maintenance-mode` إلى `/wp-content/plugins/`، أو ارفع ملف ZIP من صفحة **الإضافات ← أضف إضافة جديدة ← رفع إضافة**.
+2. فعّل الإضافة من لوحة تحكم WordPress.
+3. افتح إعدادات الإضافة وفعّل وضع الصيانة.
+4. انسخ رابط المعاينة الخاص وشاركه مع العميل.
+
+## متطلبات التشغيل
+
+- WordPress 5.8 أو أحدث.
+- PHP 7.4 أو أحدث.
+- دعم اتجاه RTL والترجمة.
+
+## الخصوصية والخدمات الخارجية
+
+قد تتصل الإضافة بخدمات Google Fonts عند اختيار خط من Google، وبخدمات YouTube أو Vimeo عند استخدام فيديو من أحدهما كخلفية. كما تطلب صفحة المساعدة في لوحة التحكم معلومات عامة عن الإضافات من واجهة WordPress.org API. راجع ملف [readme.txt](readme.txt) للاطلاع على تفاصيل الخدمات الخارجية والبيانات التي قد تتم مشاركتها معها.
+
+## الترخيص
+
+الإضافة مرخصة بموجب **GNU General Public License v2.0 أو أحدث**.
 
 ---
 
