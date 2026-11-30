@@ -33,16 +33,21 @@ Kashida Coming Soon & Maintenance Mode hides your website behind a professional 
 
 ## Features
 
-- **Maintenance Mode control:** Master switch and an admin-bar status indicator.
-- **Private client preview:** Share a secret preview link. Regenerate it to revoke the previous link and its sessions.
-- **Flexible session duration:** 12 hours, 24 hours, 3 days, 7 days or Unlimited (browser-session cookie).
-- **Built-in template:** Logo, headline, description, contact buttons and social icons.
-- **Multiple backgrounds:** Solid color, gradient, image with overlay, MP4, YouTube or Vimeo video with a fallback image.
-- **Typography controls:** Curated Google Fonts or a custom family name, with configurable weights and sizes.
-- **Custom Page mode:** Use a published page built with Gutenberg, Elementor, Bricks, Divi, WPBakery or a theme template — no shortcode required. Builder compatibility should be tested on your own setup.
-- **Live Preview:** Preview unsaved changes in Desktop, Tablet and Mobile views.
+- **Maintenance Mode control:** Enable or disable maintenance mode with a master switch, and monitor its current status from the WordPress admin bar.
+- **Private client preview link:** Generate a secret link that lets clients browse the actual website while it is under development — without creating an account, logging in, or entering a password or PIN. Regenerate the link to revoke the previous link and its active sessions.
+- **Flexible preview sessions:** Choose 12 hours, 24 hours, 3 days, 7 days, or Unlimited (until the browser session ends).
+- **Two page design modes:** Create the Coming Soon or Maintenance page using the plugin's built-in template, or select an existing published WordPress page as a **Custom Page**. Custom pages can be created with the block editor or a page builder; no plugin shortcode is required. Test compatibility with your chosen theme and builder.
+- **Built-in page content controls:** Customize the logo, logo width, headline, description, contact details, social profiles, and custom links from the plugin settings.
+- **Contact and location links:** Add phone, WhatsApp, email, and address details, plus custom links with configurable destinations and labels for other contact methods or useful pages.
+- **Social media profiles:** Add links for Facebook, Instagram, X, LinkedIn, YouTube, TikTok, and Telegram. Only configured social links are displayed.
+- **Branding and color customization:** Upload your own logo and adjust text colors, secondary text colors, card/background treatment, button colors, button text, and social icon colors to match your brand.
+- **Flexible background choices:** Use a solid color, a customizable gradient, an image with adjustable position, size, repeat and overlay, or a video background. Video options include a self-hosted MP4 or a YouTube/Vimeo URL, with a fallback poster image.
+- **Interactive background effects:** Add optional animated effects including Network Particles, Floating Particles, Mouse Spotlight, Aurora, and Animated Gradient. Configure effect colors, density, speed, opacity, size, and interaction strength.
+- **Element hover and interaction effects:** Subtle interactive feedback for the logo, contact icons, contact labels/links, and social icons, including scale, glow, underline, and hover/tap responses.
+- **Arabic and English typography options:** Choose from curated fonts including Inter, Poppins, Roboto, Cairo, Tajawal, IBM Plex Sans Arabic, and Noto Sans Arabic, or enter a custom font family name. Configure font weights and sizes for headings, body text, and buttons.
+- **Live Preview:** Preview design changes, including unsaved settings, in Desktop, Tablet, and Mobile views.
 - **Maintenance responses:** Public page and REST API requests receive HTTP 503 with Retry-After and noindex directives. Administrators and valid client-preview sessions retain access.
-- **RTL and translation ready.**
+- **RTL and translation ready:** The public page follows the website's text direction and supports right-to-left layouts.
 
 ## Screenshots
 
@@ -120,16 +125,21 @@ This project is licensed under the GNU General Public License v2.0 or later. See
 
 ## أبرز المميزات
 
-- **تفعيل وضع الصيانة:** مفتاح رئيسي للتحكم في وضع الصيانة، مع مؤشر حالة في شريط إدارة WordPress.
-- **رابط معاينة خاص للعميل:** إنشاء رابط سري لمشاركة الموقع قيد التطوير، مع إمكانية إعادة إنشاء الرابط لإلغاء صلاحية الرابط السابق وجلساته.
-- **مدد جلسة مرنة:** 12 ساعة، أو 24 ساعة، أو 3 أيام، أو 7 أيام، أو حتى إغلاق جلسة المتصفح.
-- **قالب مدمج:** تخصيص الشعار والعنوان والوصف وأزرار التواصل وأيقونات الشبكات الاجتماعية.
-- **أنواع متعددة للخلفيات:** لون ثابت، تدرج لوني، صورة مع طبقة تراكب، أو فيديو MP4 وYouTube وVimeo مع صورة بديلة.
-- **التحكم في الخطوط:** اختيار خطوط Google Fonts أو إدخال اسم خط مخصص، مع التحكم في الأوزان والأحجام.
-- **وضع الصفحة المخصصة:** استخدام صفحة منشورة مصممة عبر Gutenberg أو Elementor أو Bricks أو Divi أو WPBakery أو قالب الموقع، دون الحاجة إلى Shortcode. يُنصح باختبار التوافق مع أداة بناء الصفحات المستخدمة في الموقع.
-- **معاينة مباشرة:** مشاهدة التعديلات غير المحفوظة بأوضاع سطح المكتب والتابلت والهاتف.
-- **استجابات الصيانة:** يحصل الزوار وطلبات REST API العامة على استجابة HTTP 503 مع ترويسة Retry-After وتوجيهات منع الفهرسة، بينما يحتفظ المسؤولون وأصحاب جلسات المعاينة الصالحة بإمكانية الوصول.
-- **دعم RTL والترجمة:** تتوافق صفحة العرض مع اتجاه اللغة وإعدادات الترجمة.
+- **التحكم في وضع الصيانة:** تفعيل أو إيقاف وضع الصيانة من مفتاح رئيسي، مع مؤشر يوضح الحالة الحالية في شريط إدارة WordPress.
+- **رابط معاينة سري للعميل:** إنشاء رابط خاص يتيح للعميل تصفح الموقع الفعلي أثناء التطوير دون إنشاء حساب أو تسجيل الدخول أو إدخال كلمة مرور أو PIN. يمكن إعادة إنشاء الرابط لإلغاء الرابط السابق وجلساته النشطة.
+- **تحديد مدة جلسة المعاينة:** اختيار 12 ساعة، أو 24 ساعة، أو 3 أيام، أو 7 أيام، أو استمرار الجلسة حتى إغلاق المتصفح.
+- **طريقتان لتصميم الصفحة:** إنشاء صفحة Coming Soon أو Maintenance باستخدام القالب المدمج داخل الإضافة، أو اختيار صفحة WordPress منشورة مسبقًا عبر وضع **Custom Page**. يمكن تصميم الصفحة باستخدام محرر المكونات أو أدوات بناء الصفحات، دون الحاجة إلى Shortcode من الإضافة. يُنصح باختبار التوافق مع القالب وأداة البناء المستخدمة.
+- **تخصيص محتوى الصفحة:** التحكم في الشعار وحجمه والعنوان والوصف وبيانات التواصل وروابط الشبكات الاجتماعية والروابط الإضافية من إعدادات الإضافة.
+- **روابط التواصل والعنوان:** إضافة رقم الهاتف وWhatsApp والبريد الإلكتروني والعنوان، مع إمكانية إضافة روابط مخصصة وتحديد وجهاتها وتسمياتها لوسائل تواصل أو صفحات أخرى.
+- **روابط الشبكات الاجتماعية:** دعم Facebook وInstagram وX وLinkedIn وYouTube وTikTok وTelegram، مع عرض الروابط التي يتم إعدادها فقط.
+- **تخصيص الهوية والألوان:** رفع شعارك الخاص والتحكم في ألوان النص والنص الثانوي والبطاقة/الخلفية والأزرار ونصوص الأزرار وأيقونات الشبكات الاجتماعية، بما يتناسب مع الهوية البصرية للموقع.
+- **خلفيات متنوعة وقابلة للتخصيص:** اختيار لون ثابت أو تدرج لوني قابل للتعديل أو صورة مع التحكم في موضعها وحجمها وتكرارها وطبقة التعتيم، أو خلفية فيديو. تشمل خيارات الفيديو ملف MP4 مستضافًا على الموقع أو رابط YouTube/Vimeo، مع إمكانية تحديد صورة بديلة للفيديو.
+- **مؤثرات بصرية تفاعلية للخلفية:** إضافة مؤثرات اختيارية متحركة تشمل Network Particles وFloating Particles وMouse Spotlight وAurora وAnimated Gradient، مع التحكم في الألوان والكثافة والسرعة والشفافية والحجم وقوة التفاعل.
+- **مؤثرات للعناصر وروابط الصفحة:** تأثيرات تفاعلية عند المرور أو النقر على الشعار وأيقونات التواصل وتسميات الروابط وأيقونات الشبكات الاجتماعية، مثل التكبير والتوهج والخط السفلي والاستجابة للمس.
+- **خطوط عربية وإنجليزية:** الاختيار من مجموعة خطوط تشمل Inter وPoppins وRoboto وCairo وTajawal وIBM Plex Sans Arabic وNoto Sans Arabic، أو إدخال اسم عائلة خط مخصص. يمكن ضبط أوزان وأحجام خطوط العناوين والنصوص والأزرار.
+- **المعاينة المباشرة:** مشاهدة تغييرات التصميم، بما فيها التعديلات غير المحفوظة، بأوضاع سطح المكتب والتابلت والهاتف.
+- **استجابات وضع الصيانة:** يحصل الزوار وطلبات REST API العامة على استجابة HTTP 503 مع ترويسة Retry-After وتوجيهات منع الفهرسة، بينما يحتفظ المسؤولون وأصحاب جلسات المعاينة الصالحة بإمكانية الوصول.
+- **دعم RTL والترجمة:** تتبع صفحة العرض اتجاه لغة الموقع وتدعم تخطيط الكتابة من اليمين إلى اليسار.
 
 ## التثبيت والاستخدام
 
