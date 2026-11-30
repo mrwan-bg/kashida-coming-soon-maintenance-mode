@@ -1,0 +1,43 @@
+html{-webkit-text-size-adjust:100%}
+body.kcsmm{margin:0;min-height:100vh;font-family:var(--kfont);color:var(--kt);position:relative;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.kcsmm *,.kcsmm *:before,.kcsmm *:after{box-sizing:border-box}
+.kcsmm .kcsmm-bg{position:fixed;inset:0;z-index:0}
+.kcsmm .kcsmm-video{position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.kcsmm .kcsmm-video iframe,.kcsmm .kcsmm-video video{position:absolute;top:50%;left:50%;width:100vw;height:56.25vw;min-height:100vh;min-width:177.78vh;transform:translate(-50%,-50%);border:0;object-fit:cover}
+.kcsmm .kcsmm-overlay{position:fixed;inset:0;z-index:2;pointer-events:none}
+.kcsmm .kcsmm-main{position:relative;z-index:3;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}
+.kcsmm .kcsmm-card{width:100%;max-width:760px;text-align:center;background:var(--kcard);border-radius:20px;padding:40px 28px}
+.kcsmm .kcsmm-logo{display:block;margin:0 auto 28px;width:var(--klogo);max-width:100%;height:auto;transform:translateZ(0);transform-origin:center;transition:transform .25s ease,filter .25s ease}
+.kcsmm .kcsmm-logo:hover,.kcsmm .kcsmm-logo:focus-visible{transform:scale(1.07);filter:drop-shadow(0 7px 14px rgba(0,0,0,.22))}
+.kcsmm .kcsmm-headline{margin:0 0 16px;font-size:var(--ksh);font-weight:var(--kwh);line-height:1.2;color:var(--kt)}
+.kcsmm .kcsmm-text{margin:0 auto 30px;max-width:620px;font-size:var(--ksb);font-weight:var(--kwb);line-height:1.6;color:var(--kt2)}
+.kcsmm ul{list-style:none;margin:0;padding:0}
+.kcsmm .kcsmm-contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 22px;margin-bottom:28px}
+.kcsmm .kcsmm-contacts a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--kt2);font-size:var(--ksbt);font-weight:var(--kwbt);transition:transform .25s ease,color .25s ease}
+.kcsmm .kcsmm-contacts a:hover,.kcsmm .kcsmm-contacts a:focus-visible{transform:translateY(-5px);color:var(--kt)}
+.kcsmm .kcsmm-ico{display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:50%;background:var(--kbtn);color:var(--kbtnt);transition:transform .25s ease,filter .25s ease,box-shadow .25s ease}
+.kcsmm .kcsmm-ico svg{width:26px;height:26px}
+.kcsmm .kcsmm-contacts a:hover .kcsmm-ico,.kcsmm .kcsmm-contacts a:focus-visible .kcsmm-ico{transform:scale(1.12);filter:brightness(1.12);box-shadow:0 7px 18px rgba(0,0,0,.22)}
+.kcsmm a:focus-visible{outline:3px solid var(--kt);outline-offset:4px;border-radius:8px}
+.kcsmm .kcsmm-social{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding-top:22px;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,var(--kt) 35%,transparent);color:var(--ksocial)}
+.kcsmm .kcsmm-social a{display:flex;color:var(--ksocial);opacity:.9;padding:4px;transform-origin:center;transition:transform .25s ease,color .25s ease,opacity .25s ease,filter .25s ease}
+.kcsmm .kcsmm-social a:hover,.kcsmm .kcsmm-social a:focus-visible{opacity:1;transform:translateY(-5px) scale(1.18);color:var(--kbtn);filter:drop-shadow(0 4px 6px rgba(0,0,0,.2))}
+.kcsmm .kcsmm-social svg{width:26px;height:26px}
+@media (max-width:600px){.kcsmm .kcsmm-card{padding:28px 8px}.kcsmm .kcsmm-ico{width:54px;height:54px}}
+/* Hover and focus effects (logo, contact icons, links, social icons) */
+.kcsmm .kcsmm-logo:hover,.kcsmm .kcsmm-logo:focus-visible,.kcsmm .kcsmm-logo:active{transform:scale(1.07);filter:drop-shadow(0 7px 14px rgba(0,0,0,.22)) drop-shadow(0 0 16px color-mix(in srgb,var(--kbtn) 55%,transparent))}
+.kcsmm .kcsmm-contacts a:active{transform:translateY(-3px)}
+.kcsmm .kcsmm-contacts a:hover .kcsmm-ico,.kcsmm .kcsmm-contacts a:focus-visible .kcsmm-ico,.kcsmm .kcsmm-contacts a:active .kcsmm-ico{transform:scale(1.12);filter:brightness(1.12);box-shadow:0 0 0 6px color-mix(in srgb,var(--kbtn) 30%,transparent),0 7px 18px rgba(0,0,0,.22)}
+.kcsmm .kcsmm-lbl{position:relative;display:inline-block;padding-bottom:3px}
+.kcsmm .kcsmm-lbl:after{content:"";position:absolute;left:50%;bottom:0;width:0;height:2px;border-radius:2px;background:var(--kbtn);transition:width .25s ease,left .25s ease}
+.kcsmm .kcsmm-contacts a:hover .kcsmm-lbl:after,.kcsmm .kcsmm-contacts a:focus-visible .kcsmm-lbl:after,.kcsmm .kcsmm-contacts a:active .kcsmm-lbl:after{width:100%;left:0}
+.kcsmm .kcsmm-social a:active{opacity:1;transform:translateY(-5px) scale(1.18);color:var(--kbtn)}
+
+/* Reduced motion: keep hover feedback, but gentle (no travel, short fades). Turn off "Calm the effect" for full motion. */
+@media (prefers-reduced-motion:reduce){
+.kcsmm:not(.kcsmm-full-motion) *{transition-duration:.12s!important;scroll-behavior:auto!important}
+.kcsmm:not(.kcsmm-full-motion) .kcsmm-logo:hover,.kcsmm:not(.kcsmm-full-motion) .kcsmm-logo:focus-visible,.kcsmm:not(.kcsmm-full-motion) .kcsmm-logo:active{transform:scale(1.03)}
+.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:hover,.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:focus-visible,.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:active{transform:none}
+.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:hover .kcsmm-ico,.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:focus-visible .kcsmm-ico,.kcsmm:not(.kcsmm-full-motion) .kcsmm-contacts a:active .kcsmm-ico{transform:scale(1.04)}
+.kcsmm:not(.kcsmm-full-motion) .kcsmm-social a:hover,.kcsmm:not(.kcsmm-full-motion) .kcsmm-social a:focus-visible,.kcsmm:not(.kcsmm-full-motion) .kcsmm-social a:active{transform:scale(1.08)}
+}

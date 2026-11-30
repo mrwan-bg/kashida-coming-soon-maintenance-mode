@@ -1,0 +1,940 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kashida Coming Soon & Maintenance Mode 1.2.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: kashida-coming-soon-maintenance-mode\n"
+
+#: includes/class-kcsmm-admin.php
+msgid "General"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Content"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Typography"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Help"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maintenance Mode Active"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maintenance mode is active. Visitors cannot see your website."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Kashida Coming Soon & Maintenance Mode"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Kashida Coming Soon"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Link copied to clipboard."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Could not copy automatically. Please select the link and copy it manually."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Regenerate the preview link? The current link and every active client session will stop working immediately."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Select image"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Select MP4 video"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Use this file"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "No file selected"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "We’re Under Maintenance"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Our website is currently being updated to bring you a better experience. Please check back soon."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maintenance"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Hide your website during development with a customizable coming soon or maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Plugin sections"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "A new preview link was generated. The previous link and all earlier client sessions are now revoked."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "The maintenance page could not be created."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Save Changes"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Leave empty (use Clear) for no card background."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Live Preview"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Open Full Preview"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Preview size"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Tablet"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Mobile"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "The preview reflects unsaved changes and works even when Maintenance Mode is off."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Enable Maintenance Mode"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maintenance Mode"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Active"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Inactive"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Your website is currently hidden from the public and shows the maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Your website is publicly visible. Turn the switch on and save to show the maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Secret Client Preview Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Share this private link with your client to give them full access to the website."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Secret preview link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Copy Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Regenerate Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Regenerating a new link will immediately revoke all previous links and client sessions."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Client session duration"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "1 Hour"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "24 Hours"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "3 Days"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "7 Days"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "After opening the link, the client receives a secure session cookie and the token is removed from the address bar. Changing the duration affects new sessions only."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Design Mode"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Choose how the maintenance page will be displayed."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Built-in Template"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Use the built-in customizable template with full design and content options."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Custom Page (Page Builder Mode)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Use any published page from your website (Elementor, Gutenberg, Bricks, Divi, etc.). Choose the page below."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "How It Works"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Visitors see a professional maintenance page instead of your website."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Clients use the secret preview link to browse the full website without any login or code."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Logged-in administrators can access the website normally."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Search pages"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Type to filter…"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maintenance page"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "— Select a published page —"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "No published page is selected, so the built-in template is shown. If you created a draft page, publish it first."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Edit page"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Create Maintenance Page"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Creates a draft page with a headline and paragraph and opens the editor. Publish it, then select it here. No shortcode is needed. The public sees the page at every URL with HTTP 503; administrators and preview-link clients see the normal website. Test your page builder before launch."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Page Content"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Set the logo, main message, contact details and social media for your maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Logo"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Change Logo"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Logo Width"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Main Message"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Headline"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Description"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Contact Information (Optional)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Only filled fields are displayed."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Phone Number"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "WhatsApp Number"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Email Address"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Physical Address"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Social Media Links (Optional)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Only filled links are displayed. Use full https:// URLs."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Link type"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Label (e.g. Our website)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Label"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "URL, email or number"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Remove link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Custom Links (Optional)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Add any other links: website, email, WhatsApp, phone or any URL. They appear with the social icons."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Add Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Color Scheme"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Customize the colors of the built-in maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Primary Text Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Secondary Text Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Content Card Background"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Button Background"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Button Text Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background and typography options are on their own tabs."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background Settings"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Choose and customize the background for the maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Solid Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Gradient"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Image"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Video"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "First Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Second Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Direction"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Image Background"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Upload a background image and customize its display."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background image"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Change Image"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background Position"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background Size"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background Repeat"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Tip:"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Use a high-quality, wide image (e.g. 1920 × 1080 px) for the best results on all devices."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Video Background"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Autoplays muted and looped where the browser allows it. On mobile, slow connections and reduced-motion settings the fallback image is used instead."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Video source"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "MP4 file (Media Library)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "YouTube or Vimeo URL"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "MP4 video"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Select MP4"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Fallback poster image"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Overlay (Optional)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Add a colored overlay to improve text readability."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Overlay Color"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Overlay Opacity"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Typography Settings"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Choose Google Fonts and customize the font sizes for the maintenance page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Arabic & Latin"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Font Family (Google Fonts)"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Or use a custom Google Font"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Type the exact Google Fonts family name. If filled, it replaces the font above. Only the selected font and the chosen weights are loaded. Fonts are loaded from Google Fonts (fonts.googleapis.com), an external service. The family must offer the selected weights."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Font Weights"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Choose the default weight (thickness) for text."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Headline Weight"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Body Text Weight"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Button Text Weight"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Font Sizes"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Maximum sizes on large screens. Text scales down automatically on smaller screens."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Headline Size"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Body Text Size"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Button Text Size"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Getting Started"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Set up the plugin in a few simple steps."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Activate Maintenance Mode on the General tab and save."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Add your logo, headline and contact details on the Content tab."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Customize colors, background and fonts."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Copy the secret preview link and share it with your client."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Done. Your website is hidden from the public."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Design Modes"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "A customizable page with logo, message, contact buttons, social icons, background and typography options."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Any published page from your site is shown to the public as the maintenance page, rendered by your theme or builder."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Key Features"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Hide your website with a professional page."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Private preview link for clients (no login, no code)."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Copy and regenerate the preview link anytime; regenerating revokes old sessions."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Logged-in administrators can access the site normally."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Background options: color, gradient, image or video."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Google Fonts with full typography control."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "SEO friendly: sends HTTP 503 with Retry-After and noindex directives."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Responsive layouts with RTL and LTR support."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "FAQs"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "How do I hide my website?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Go to the General tab, switch Maintenance Mode on and click Save Changes. Visitors will see the maintenance page while administrators see the normal website."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "How does the private preview link work?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Opening the secret link creates a secure, time-limited session cookie in the visitor’s browser and removes the token from the address bar. No login or code is needed. Regenerating the link revokes the old link and all existing sessions."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Can clients access the complete website?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Yes. While their session is valid, clients can browse every page without reusing the link. If they clear cookies or the session expires, they need the link again."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Will maintenance mode affect Google indexing?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "The plugin sends HTTP 503 with a Retry-After header and noindex directives, which tells search engines the downtime is temporary. Long outages can still affect crawling, so keep maintenance short."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Can I use Elementor or another page builder?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Yes, choose Custom Page mode and select a published page. The page is rendered by WordPress with your theme and builder. Compatibility depends on the builder, so please test your own setup."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Does the plugin support caching plugins?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "The plugin sends no-cache headers and sets the standard DONOTCACHE constants. External caches and CDNs may need a bypass rule for the cookie kcsmm_preview_session and the query parameter kc. See the readme for details."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Does the plugin support RTL?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Yes. The maintenance page and the dashboard follow the site language direction. Arabic-capable Google Fonts such as Tajawal, Cairo, IBM Plex Sans Arabic and Noto Sans Arabic are included."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Quick Actions"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "View Live Preview"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Copy Preview Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Regenerate Preview Link"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Need Support?"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "If you have any questions or need help, please contact Kashida Media Services."
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "Get Support"
+msgstr ""
+
+#: includes/class-kcsmm-admin.php
+msgid "View Documentation"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Background video"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Call"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Email"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Location"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Contact"
+msgstr ""
+
+#: includes/class-kcsmm-renderer.php
+msgid "Social media"
+msgstr ""
+
+#: includes/class-kcsmm-request.php
+msgid "Service temporarily unavailable."
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Light (300)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Regular (400)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Medium (500)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Semi-Bold (600)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Bold (700)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Extra-Bold (800)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Center Center"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Center Top"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Center Bottom"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Left Center"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Right Center"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Cover (Fill)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Contain"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Auto"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "No Repeat"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Repeat"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Repeat Vertically"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Top to Bottom"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Bottom to Top"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Left to Right"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Right to Left"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Diagonal (Top Left to Bottom Right)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Diagonal (Top Right to Bottom Left)"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Video URL"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Website"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Phone"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Other link"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "Custom Links"
+msgstr ""
+
+#: includes/class-kcsmm-settings.php
+msgid "The value entered for “%s” is not valid and was not saved."
+msgstr ""
+
+
+msgid "12 Hours"
+msgstr ""
+
+msgid "Unlimited"
+msgstr ""
