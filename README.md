@@ -91,7 +91,7 @@ The plugin may load Google Fonts when selected, and may load YouTube or Vimeo wh
 
 ## License
 
-This project is licensed under the GNU General Public License v2.0 or later. See [LICENSE](LICENSE) for details.
+This project is licensed under the GNU General Public License v2.0 or later. See the [GNU GPL v2 license](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) for details.
 
 ---
 
